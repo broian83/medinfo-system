@@ -1,6 +1,6 @@
 [build]
   publish = "dist"
-  command = "mkdir dist && cp frontend/* dist/ && mkdir dist/admin && cp admin-dashboard/* dist/admin/"
+  command = "mkdir -p dist && cp -r frontend/. dist/ && mkdir -p dist/admin && cp -r admin-dashboard/. dist/admin/"
 
 [[redirects]]
   from = "/admin"
